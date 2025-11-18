@@ -1,0 +1,10 @@
+# iOS Permissions
+
+To enable SMS reading on iOS (limited functionality), add to Info.plist:
+
+```xml
+<key>NSUserTrackingUsageDescription</key>
+<string>We need access to track credit card transactions</string>
+```
+
+Note: iOS has restrictions on SMS access. Consider using manual entry or banking APIs as alternatives.

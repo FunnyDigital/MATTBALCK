@@ -1,0 +1,44 @@
+{
+  "expo": {
+    "name": "Credit Card Manager",
+    "slug": "credit-card-manager",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#3B82F6"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.creditcardmanager"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#3B82F6"
+      },
+      "permissions": [
+        "READ_SMS",
+        "RECEIVE_SMS"
+      ],
+      "package": "com.creditcardmanager"
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "extra": {
+      "firebase": {
+        "apiKey": "AIzaSyDGElg42vdnIGN8yLaeZmudQTsiMse3RnY",
+        "authDomain": "creditcardz.firebaseapp.com",
+        "projectId": "creditcardz",
+        "storageBucket": "creditcardz.firebasestorage.app",
+        "messagingSenderId": "519408574780",
+        "appId": "1:519408574780:web:63d15f566f9313598c3e39",
+        "measurementId": "G-EENVDWYFF5"
+      }
+    }
+  }
+}
